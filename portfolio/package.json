@@ -1,0 +1,17 @@
+{
+  "name": "akshay-portfolio",
+  "version": "1.0.0",
+  "description": "Akshay's AI Engineer Portfolio",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node server.cjs",
+    "build": "node build.cjs",
+    "start": "node server.cjs"
+  },
+  "keywords": ["portfolio", "ai", "engineer"],
+  "author": "Akshay",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.1.0"
+  }
+}
