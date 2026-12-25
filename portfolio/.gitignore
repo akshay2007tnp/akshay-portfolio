@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+Akshay-Portfolio.html
+
+# Logs
+*.log
+npm-debug.log*
+
+# Misc
+.DS_Store
