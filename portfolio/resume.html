@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download résumé — Akshay</title>
+  <style>
+    @font-face{font-family:Poppins;src:url("assets/poppins-bold.woff2");font-weight:700;font-display:swap}
+    body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:#020205;color:#fff;font:16px/1.5 system-ui,sans-serif}
+    main{padding:24px;text-align:center}
+    h1{font:700 clamp(36px,10vw,84px)/1 Poppins,sans-serif;letter-spacing:-.04em;margin:0}
+    p{color:#c7c7ce}
+    a{color:white;display:inline-block;padding:14px 20px;text-underline-offset:5px;text-decoration-color:#ff4146}
+    #save{font-weight:700;text-decoration:none;background:#ffffff0f;border:1px solid #ffffff52;border-radius:40px}
+    #save:is(:hover,:focus-visible){border-color:#ff4146;background:#ff41461f}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>AKSHAY</h1>
+    <p>AI Engineer · Résumé · PDF</p>
+    <p>Your download should start automatically.</p>
+    <a id="save" href="assets/Akshay_D_Resume.pdf" download="Akshay_D_Resume.pdf">Download PDF</a>
+    <a href="assets/Akshay_D_Resume.pdf?view=1">Open PDF</a>
+  </main>
+  <script>
+    if (window.self === window.top) document.getElementById('save').click();
+  </script>
+</body>
+</html>
